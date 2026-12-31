@@ -1,6 +1,11 @@
 {
   "servers": [
     {
+      "name": "my_SideStore",
+      "address": "https://anisette-v3-server-zk5r.onrender.com",
+      "kind": 2
+    },
+    {
       "name": "SideStore",
       "address": "https://ani.sidestore.io",
       "kind": 2
